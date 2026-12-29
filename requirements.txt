@@ -1,0 +1,4 @@
+streamlit>=1.52
+openai>=1.60
+pdfplumber>=0.11
+pandas>=2.2

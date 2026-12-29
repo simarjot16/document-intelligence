@@ -1,0 +1,277 @@
+{
+  "quote_alder.pdf": {
+    "type": "Quotation",
+    "fields": {
+      "supplier": {
+        "value": "Alder Example Fittings Ltd",
+        "quote": "Alder Example Fittings Ltd",
+        "page": 1
+      },
+      "quote_number": {
+        "value": "AEF-1042",
+        "quote": "Quotation number: AEF-1042",
+        "page": 1
+      },
+      "quote_date": {
+        "value": "4 January 2027",
+        "quote": "Date: 4 January 2027",
+        "page": 1
+      },
+      "valid_until": {
+        "value": "3 February 2027",
+        "quote": "Valid until: 3 February 2027",
+        "page": 1
+      },
+      "subtotal": {
+        "value": "GBP 11,880.00",
+        "quote": "Subtotal: GBP 11,880.00",
+        "page": 1
+      },
+      "tax": {
+        "value": "GBP 2,376.00",
+        "quote": "VAT at 20%: GBP 2,376.00",
+        "page": 1
+      },
+      "total": {
+        "value": "GBP 14,256.00",
+        "quote": "Total payable: GBP 14,256.00",
+        "page": 1
+      },
+      "delivery_time": {
+        "value": "15 working days",
+        "quote": "Delivery within 15 working days of order.",
+        "page": 1
+      },
+      "payment_terms": {
+        "value": "30 days from invoice date",
+        "quote": "Payment due 30 days from invoice date.",
+        "page": 1
+      },
+      "warranty": {
+        "value": "5-year warranty",
+        "quote": "All workbenches carry a 5-year warranty.",
+        "page": 1
+      }
+    }
+  },
+  "quote_birch.pdf": {
+    "type": "Quotation",
+    "fields": {
+      "supplier": {
+        "value": "Birch Sample Supplies Ltd",
+        "quote": "Birch Sample Supplies Ltd",
+        "page": 1
+      },
+      "quote_number": {
+        "value": "Q-77810",
+        "quote": "Quotation number: Q-77810",
+        "page": 1
+      },
+      "quote_date": {
+        "value": "6 January 2027",
+        "quote": "Date: 6 January 2027",
+        "page": 1
+      },
+      "valid_until": {
+        "value": "20 January 2027",
+        "quote": "Valid until: 20 January 2027",
+        "page": 1
+      },
+      "subtotal": {
+        "value": "GBP 11,130.00",
+        "quote": "Subtotal: GBP 11,130.00",
+        "page": 1
+      },
+      "tax": {
+        "value": "GBP 2,226.00",
+        "quote": "VAT at 20%: GBP 2,226.00",
+        "page": 1
+      },
+      "total": {
+        "value": "GBP 13,356.00",
+        "quote": "Total payable: GBP 13,356.00",
+        "page": 1
+      },
+      "delivery_time": {
+        "value": "6 weeks",
+        "quote": "Estimated delivery: 6 weeks.",
+        "page": 1
+      },
+      "payment_terms": {
+        "value": "50% deposit with order, balance before dispatch",
+        "quote": "50% deposit with order, balance before dispatch.",
+        "page": 1
+      },
+      "warranty": {
+        "value": null,
+        "quote": null,
+        "page": null
+      }
+    }
+  },
+  "quote_cedar.pdf": {
+    "type": "Quotation",
+    "fields": {
+      "supplier": {
+        "value": "Cedar Demo Interiors Ltd",
+        "quote": "Cedar Demo Interiors Ltd",
+        "page": 1
+      },
+      "quote_number": {
+        "value": "CDI/2027/018",
+        "quote": "Quotation number: CDI/2027/018",
+        "page": 1
+      },
+      "quote_date": {
+        "value": "5 January 2027",
+        "quote": "Date: 5 January 2027",
+        "page": 1
+      },
+      "valid_until": {
+        "value": "5 March 2027",
+        "quote": "Valid until: 5 March 2027",
+        "page": 1
+      },
+      "subtotal": {
+        "value": "GBP 11,920.00",
+        "quote": "Subtotal: GBP 11,920.00",
+        "page": 1
+      },
+      "tax": {
+        "value": "GBP 2,384.00",
+        "quote": "VAT at 20%: GBP 2,384.00",
+        "page": 1
+      },
+      "total": {
+        "value": "GBP 14,340.00",
+        "quote": "Total payable: GBP 14,340.00",
+        "page": 1
+      },
+      "delivery_time": {
+        "value": "10 working days",
+        "quote": "Delivery within 10 working days of order.",
+        "page": 1
+      },
+      "payment_terms": {
+        "value": "14 days from invoice date",
+        "quote": "Payment due 14 days from invoice date.",
+        "page": 1
+      },
+      "warranty": {
+        "value": "2-year warranty",
+        "quote": "Goods are covered by a 2-year warranty.",
+        "page": 1
+      }
+    }
+  },
+  "services_agreement.pdf": {
+    "type": "Contract",
+    "fields": {
+      "client": {
+        "value": "Northfield Example Retail Ltd",
+        "quote": "Northfield Example Retail Ltd (the \"Client\")",
+        "page": 1
+      },
+      "provider": {
+        "value": "Larkspur Sample Analytics Ltd",
+        "quote": "Larkspur Sample Analytics Ltd (the \"Provider\")",
+        "page": 1
+      },
+      "start_date": {
+        "value": "1 February 2027",
+        "quote": "The agreement starts on 1 February 2027",
+        "page": 1
+      },
+      "term": {
+        "value": "12 months",
+        "quote": "an initial term of 12 months",
+        "page": 1
+      },
+      "renewal": {
+        "value": "renews automatically for further periods of 12 months",
+        "quote": "It then renews automatically for further periods of 12 months unless either party gives notice.",
+        "page": 1
+      },
+      "notice": {
+        "value": "60 days' written notice",
+        "quote": "giving at least 60 days' written notice",
+        "page": 2
+      },
+      "payment_terms": {
+        "value": "within 30 days of receipt",
+        "quote": "pay each undisputed invoice within 30 days of receipt",
+        "page": 1
+      },
+      "liability_cap": {
+        "value": "GBP 50,000",
+        "quote": "total liability in any contract year is limited to GBP 50,000",
+        "page": 2
+      },
+      "confidentiality": {
+        "value": null,
+        "quote": null,
+        "page": null
+      },
+      "governing_law": {
+        "value": "England and Wales",
+        "quote": "governed by the laws of England and Wales",
+        "page": 2
+      }
+    }
+  },
+  "screening_study.pdf": {
+    "type": "Research paper",
+    "fields": {
+      "design": {
+        "value": "prospective cohort study",
+        "quote": "We carried out a prospective cohort study",
+        "page": 1
+      },
+      "sample_size": {
+        "value": "1,000",
+        "quote": "1,000 completed the study and were included in the analysis",
+        "page": 1
+      },
+      "population": {
+        "value": "Adults aged 40 to 65 with no previous diagnosis",
+        "quote": "Adults aged 40 to 65 with no previous diagnosis were invited",
+        "page": 1
+      },
+      "follow_up": {
+        "value": "40 (3.8%) were lost to follow-up",
+        "quote": "40 (3.8%) were lost to follow-up",
+        "page": 1
+      },
+      "sensitivity": {
+        "value": "94.0%",
+        "quote": "sensitivity of 94.0%",
+        "page": 1
+      },
+      "specificity": {
+        "value": "96.0%",
+        "quote": "specificity of 96.0%",
+        "page": 1
+      },
+      "ppv": {
+        "value": null,
+        "quote": null,
+        "page": null
+      },
+      "npv": {
+        "value": null,
+        "quote": null,
+        "page": null
+      },
+      "confidence_intervals": {
+        "value": "95% CI 83.5% to 98.7%",
+        "quote": "sensitivity of 94.0% (95% CI 83.5% to 98.7%)",
+        "page": 1
+      },
+      "limitations": {
+        "value": "Only 50 participants had the condition, so the sensitivity estimate is imprecise",
+        "quote": "Only 50 participants had the condition, so the sensitivity estimate is imprecise.",
+        "page": 1
+      }
+    }
+  }
+}
